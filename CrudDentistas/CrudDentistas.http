@@ -1,0 +1,6 @@
+@CrudDentistas_HostAddress = http://localhost:5192
+
+GET {{CrudDentistas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
